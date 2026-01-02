@@ -108,28 +108,11 @@ Both content types have grown over time, with movies consistently leading.
 
 ---
 
-## 🎯 Project Type
-✔ Data Cleaning  
-✔ Exploratory Data Analysis (EDA)  
-✔ Data Visualization  
-
-🚫 No predictive modeling (by design)
-
----
-
 ## 📌 What I Learned
 - Cleaning real-world datasets with missing and inconsistent values
 - Handling categorical and multi-label features
 - Structuring an EDA-focused data analysis project
 - Communicating insights through clear visualizations
-
----
-
-## 🚀 Possible Improvements
-- Deeper genre-level analysis
-- Country-based content trends
-- Interactive visualizations (e.g., Plotly)
-- Extension to predictive modeling in future projects
 
 ---
 
@@ -145,11 +128,5 @@ Both content types have grown over time, with movies consistently leading.
 ┃ ┗ type_by_year_trend.png
 ┣ 📄 nb.ipynb
 ┣ 📄 netflix_titles.csv
-┣ 📄 generate_images.py
 ┗ 📄 README.md
 ```
-
----
-
-## 🙌 Conclusion
-This project demonstrates a **data analyst–style approach** to working with real-world data, focusing on data quality, exploration, and insight generation.
