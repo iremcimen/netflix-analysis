@@ -70,7 +70,7 @@ The number of titles added to Netflix increased significantly after 2015.
 ---
 
 ### ⏱ Movie Duration Distribution
-![Movie Duration](images/movie_duration.png)
+![Movie Duration](images/release_year_histogram.png)
 
 Most movies cluster around 90-120 minutes (standard feature-length).
 
@@ -140,7 +140,7 @@ Both content types have grown over time, with movies consistently leading.
 ┣ 📁 images
 ┃ ┣ type_distribution.png
 ┃ ┣ content_over_time.png
-┃ ┣ movie_duration.png
+┃ ┣ release_year_histogram.png
 ┃ ┣ top_genres.png
 ┃ ┗ type_by_year_trend.png
 ┣ 📄 nb.ipynb
