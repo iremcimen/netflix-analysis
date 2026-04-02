@@ -100,8 +100,8 @@ Both content types have grown over time, with movies consistently leading.
 
 ## 🛠 Tools & Libraries
 - Python
-- Pandas
 - NumPy
+- Pandas
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
